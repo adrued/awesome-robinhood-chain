@@ -20,6 +20,7 @@
 
 - `[live]` **[Arbitrum Orbit](https://arbitrum.io/orbit)** — the L2 stack Robinhood Chain is built on.
 - `[live]` **[Robinhood Chain RPC](https://robinhood.com)** — public JSON-RPC for reads and transactions.
+- `[live]` **[Holosol](https://holosol.xyz/)** - pay-per-call Robinhood Chain JSON-RPC (`https://holosol.xyz/evm/robinhood`, chainId 4663) via x402 v2 with no API keys.
 - `[live]` **Stock Tokens** — tokenized equities (NVDA, AAPL, GOOG…) as ERC-20s with 24/7 markets.
 
 ## DEXs & Liquidity
