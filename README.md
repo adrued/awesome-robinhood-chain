@@ -46,6 +46,7 @@
 ## Agents & Automation
 
 - `[beta]` **[Bastion](https://github.com/adrydevel/bastion)** — autonomous, verifiable AI fund. A swarm of agents (running on [Nous Research](https://nousresearch.com) Hermes) trades tokenized stocks and anchors a proof of every decision on-chain.
+- `[live]` **[Cubs](https://usecubs.com)** — cloud Linux computers for coding agents such as Claude Code and Codex. Its $CUBS token (`0xF2883CC7F288d249Eb8D707592BF262bC823b67c`) launched on Robinhood Chain; source at [use-cubs/cubs-app](https://github.com/use-cubs/cubs-app).
 - `[experimental]` **Keeper bots** — recurring-buy and rebalance automation for Stock Tokens.
 
 ## Docs & Learning
