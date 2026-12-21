@@ -47,6 +47,7 @@
 
 - `[beta]` **[Bastion](https://github.com/adrydevel/bastion)** — autonomous, verifiable AI fund. A swarm of agents (running on [Nous Research](https://nousresearch.com) Hermes) trades tokenized stocks and anchors a proof of every decision on-chain.
 - `[experimental]` **Keeper bots** — recurring-buy and rebalance automation for Stock Tokens.
+- `[live]` **[x402 Warehouse](https://x402warehouse.com)** — verified x402 and MCP catalog and pre-payment trust gate (operated by Van Born Labs); its paid routes accept USDG on Robinhood Chain as well as USDC on Base, Solana, Polygon and Arbitrum.
 
 ## Docs & Learning
 
