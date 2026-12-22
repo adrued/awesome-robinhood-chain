@@ -27,10 +27,12 @@
 - `[live]` **[Uniswap](https://uniswap.org)** — live on Robinhood Chain from day one.
 - `[live]` **[1inch](https://1inch.io)** — DEX aggregator routing across pools.
 - `[beta]` **[Lighter](https://lighter.xyz)** — orderbook-style trading for Stock Tokens.
+- `[live]` **[Feel.cash](https://feel.cash)** — stocks app for web, iOS and Android where you can buy and hold Stock Tokens and compare their price with other issuers.
 
 ## Oracles & Data
 
 - `[live]` **[Chainlink](https://chain.link)** — the canonical price oracle for Robinhood Chain.
+- `[live]` **[Feel.cash data API](https://feel.cash/agents)** — free, keyless REST API and MCP server with buy and sell quotes, spreads and liquidity for Stock Tokens, compared with other issuers and chains.
 - `[beta]` **On-chain NAV feeds** — continuous mark prices for tokenized equities.
 
 ## Wallets & Custody
